@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Def for Purchase Reqs'
+define service Z_PR_SERVICE_DEF {
+  expose Z_I_PR_HEADER as PurchaseRequisitions;
+  expose Z_I_PR_ITEM   as PurchaseRequisitionItems;
+}
